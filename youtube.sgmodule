@@ -1,0 +1,12 @@
+#!name=YouTube Premium Custom
+#!desc=Chặn quảng cáo và nghe nhạc nền YouTube.
+#!system=ios
+
+[Rule]
+DOMAIN-SET,https://raw.githubusercontent.com/Blackmatrix7/ios_rule_script/master/rule/Shadowrocket/YouTube/YouTube.list,REJECT
+
+https://ahrefs.com/writing-tools/paragraph-rewriter
+^https?:\/\/[\w-]+\.googlevideo\.com\/videoplayback.*(&ot=\d+).*$ - reject
+
+[MITM]
+hostname = *.googlevideo.com, www.youtube.com, s.youtube.com
