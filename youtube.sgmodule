@@ -5,10 +5,8 @@
 [Rule]
 DOMAIN-SET,https://raw.githubusercontent.com/Blackmatrix7/ios_rule_script/master/rule/Shadowrocket/YouTube/YouTube.list,REJECT
 
-https://ahrefs.com/writing-tools/paragraph-rewriter
-^https?:\/\/[\w-]+\.googlevideo\.com\/videoplayback.*(&ot=\d+).*$ - reject
-
 [Script]
+# Đoạn mã này giúp mở khóa tính năng nghe nhạc nền và chặn quảng cáo triệt để
 youtube_premium = type=http-response,pattern=^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/(browse|next|player|search|reel\/item_details),requires-body=1,script-path=https://raw.githubusercontent.com/Maasea/sgmodule/master/script/youtube.js
 
 [MITM]
